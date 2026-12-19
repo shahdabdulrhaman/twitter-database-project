@@ -4,7 +4,7 @@ A relational database project that simulates the core data of Twitter, built wit
 
 ## ER Diagram
 
-
+![ER Diagram](er_diagram.png)
 
 ## Tables
 
